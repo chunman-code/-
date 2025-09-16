@@ -1,0 +1,232 @@
+% This document is compiled using pdfLaTeX
+% You can switch XeLaTeX/pdfLaTeX/LaTeX/LuaLaTeX in Settings
+
+\documentclass[UTF8]{ctexart}
+\usepackage{graphicx}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+\usepackage{enumitem}
+\usepackage{amsmath}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{float} 
+\usepackage{hyperref} 
+\hypersetup{ 
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=cyan,
+}
+
+\lstset{
+    basicstyle=\ttfamily,
+    keywordstyle=\color{blue},
+    commentstyle=\color{gray},
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    stepnumber=1,
+    numbersep=5pt,
+    backgroundcolor=\color{white},
+    showspaces=false,
+    showstringspaces=false,
+    showtabs=false,
+    frame=single,
+    rulecolor=\color{black},
+    tabsize=4,
+    captionpos=b,
+    breaklines=true,
+    breakatwhitespace=false,
+    escapeinside={\%*}{*)}
+}
+
+\title{实验二：shell工具和脚本、编辑器（vim）练习}
+\author{付纯幔}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{实验目的}
+本次实验旨在通过实际操作，熟悉 Linux 环境下常用的 shell 命令和 vim 编辑器的基本使用方法。通过练习文件与目录操作、文本处理、脚本编写与执行等内容，掌握 shell 脚本的基本语法和编程技巧。
+
+\section{实例}
+
+\begin{enumerate}
+\item \textbf{ls--列出目录内容}
+\begin{figure}[H] % 使用[H]强制放置在此处
+\centering
+\includegraphics[width=0.8\textwidth]{media/1.png}
+\caption{ls命令示例}
+\label{fig:ls}
+\end{figure}
+
+\item \textbf{cd--更改当前目录，进入my\_project目录}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{media/2.png}
+\caption{cd命令示例}
+\label{fig:cd}
+\end{figure}
+
+\item \textbf{pwd--打印当前目录}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{media/3.png}
+\caption{pwd命令示例}
+\label{fig:pwd}
+\end{figure}
+
+\item \textbf{mkdir--在当前目录下创建一个名为new\_folder的新目录}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{media/4（1）.png}
+\caption{mkdir命令示例}
+\label{fig:mkdir}
+\end{figure}
+
+\item \textbf{touch--创建一个new\_file.txt的空文件}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{media/5.png}
+\caption{touch命令示例}
+\label{fig:touch}
+\end{figure}
+
+\item \textbf{rm--删除data.txt文件}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{media/6.png}
+\caption{rm命令示例}
+\label{fig:rm}
+\end{figure}
+
+\item \textbf{mv--将example.dat重命名为new\_name.dat}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{media/7.png}
+\caption{mv命令示例}
+\label{fig:mv}
+\end{figure}
+
+\item \textbf{cat--查看example.txt文件的内容}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{media/8.png}
+\caption{cat命令示例}
+\label{fig:cat}
+\end{figure}
+
+\item \textbf{sort--对example.txt文件内容进行排序}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{media/9.png}
+\caption{sort命令示例}
+\label{fig:sort}
+\end{figure}
+
+\item \textbf{head--显示example.txt文件中的前3行}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{media/10.png}
+\caption{head命令示例}
+\label{fig:head}
+\end{figure}
+
+\item \textbf{i--由命令模式切换到输入模式}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{media/11.png}
+\caption{vim输入模式切换示例}
+\label{fig:vim-i}
+\end{figure}
+
+\item \textbf{yy+p--复制当前行（This is a line 3），并黏贴}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{media/12.png}
+\caption{vim复制粘贴操作示例}
+\label{fig:vim-yy}
+\end{figure}
+
+\item \textbf{保存文件并退出vim编辑器}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{media/13.png}
+\caption{vim保存退出操作示例}
+\label{fig:vim-save}
+\end{figure}
+
+\item \textbf{具有执行权限并运行脚本}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{media/14.png}
+\caption{脚本执行权限设置与运行示例}
+\label{fig:script-run}
+\end{figure}
+
+\item \textbf{dd--剪切当前行（This is a line 2）}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.45\textwidth]{media/15.png}
+\includegraphics[width=0.45\textwidth]{media/15（1）.png}
+\caption{vim剪切操作示例}
+\label{fig:vim-dd}
+\end{figure}
+
+\item \textbf{shell传递参数}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.6\textwidth]{media/161.png}
+\includegraphics[width=0.8\textwidth]{media/162.png}
+\caption{shell传递参数示例}
+\label{fig:shell-param}
+\end{figure}
+
+\item \textbf{shell运算符}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{media/171.png}
+\includegraphics[width=0.8\textwidth]{media/172.png}
+\caption{shell运算符示例}
+\label{fig:shell-op}
+\end{figure}
+
+\item \textbf{shell函数}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.6\textwidth]{media/181.png}
+\includegraphics[width=0.8\textwidth]{media/182.png}
+\caption{shell函数示例}
+\label{fig:shell-func}
+\end{figure}
+
+\item \textbf{shell数组}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.7\textwidth]{media/191.png}
+\includegraphics[width=0.8\textwidth]{media/192.png}
+\caption{shell数组示例}
+\label{fig:shell-array}
+\end{figure}
+
+\item \textbf{shell printf命令}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{media/201（1）.png}
+\includegraphics[width=0.8\textwidth]{media/202（1）.png}
+\caption{shell printf命令示例}
+\label{fig:shell-printf}
+\end{figure}
+\end{enumerate}
+
+\section{实验总结}
+通过本次实验，我掌握了常用的 shell 命令如 ls、cd、mkdir、touch、rm、mv等的使用方法，熟悉了 vim 编辑器的基本操作模式（命令模式、输入模式、底线命令模式）及其常用命令（如复制、粘贴、剪切、保存退出等）。同时，通过编写和执行 shell 脚本，了解了如何传递参数、使用运算符、定义函数等shell脚本的相关操作。实验过程中掌握了shell的常用命令及简单用法，提升了对 shell 脚本编程的理解和实践能力，为后续Linux 的进一步学习奠定了坚实基础。
+
+\section*{GitHub 仓库}
+\begin{center}
+本次实验所有代码与报告已上传至 GitHub \\
+仓库地址： \url{https://github.com/chunman-code/-/tree/master}
+\end{center}
+
+\end{document}
